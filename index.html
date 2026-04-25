@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Narendra</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&family=Playfair+Display:ital,wght@1,500&family=Great+Vibes&display=swap" rel="stylesheet">
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #eef2f3; /* Background luar lembut */
+            overflow-x: hidden;
+        }
+
+        #btn-start {
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            font-family: 'Dancing Script', cursive;
+            background-color: #1a5f7a; /* Biru elegan */
+            color: white;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: 0.4s;
+        }
+
+        #btn-start:hover {
+            background-color: #154c62;
+            transform: scale(1.05);
+        }
+
+        #letter-container {
+            display: none;
+            width: 90%;
+            max-width: 600px;
+            margin: 40px 20px;
+        }
+
+        /* Animasi Kertas Putih Menggeser */
+        .paper {
+            background: #ffffff;
+            padding: 50px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+            border-radius: 5px;
+            animation: slideUp 2s ease-out forwards;
+            line-height: 1.8;
+            /* Font Biru, Miring, Sastra */
+            color: #1a5f7a; 
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            position: relative;
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(100vh); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .title {
+            font-family: 'Great Vibes', cursive;
+            font-size: 2.2rem;
+            margin-bottom: 30px;
+            text-align: center;
+            font-style: normal; /* Biar tetap kebaca jelas */
+        }
+
+        .content {
+            font-size: 1.15rem;
+            text-align: center; /* Membuatnya lebih puitis */
+            white-space: pre-line;
+        }
+
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-family: 'Great Vibes', cursive;
+            font-size: 1.8rem;
+        }
+
+        /* Hiasan kecil biru */
+        .decor {
+            position: fixed;
+            color: #1a5f7a;
+            font-size: 15px;
+            pointer-events: none;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body>
+
+    <button id="btn-start" onclick="openLetter()">pencet disini ya ✨</button>
+
+    <div id="letter-container">
+        <div class="paper">
+            <div class="title">selamat ulang tahun</div>
+            <div class="content">
+                selamat ulang tahun, 
+                <strong>Narendra Alvian Sebastian Gemilang</strong>.
+
+                wish all the best for you. Di usiamu yang baru ini, aku doakan ketenangan dan keamanan selalu mengiringi langkahmu. Aku meminta kepada Tuhan agar Dia selalu berada di sisimu, baik saat kau merasa dekat maupun jauh dari-Nya.
+
+                Jika nanti hari-harimu tidak selalu ramah, semoga kau diberi hati yang lapang untuk menerimanya. Saat takdir belum berjalan seperti yang kau inginkan, percayalah Tuhan tahu mana jalan yang terbaik, bahkan ketika kita belum memahaminya.
+
+                Naren, mungkin aku tak bisa menyelesaikan setiap masalahmu. Tapi aku ingin menjadi seseorang yang berusaha ada di setiap langkahmu, tetap tinggal, dan tidak pergi saat badai datang.
+
+                Aku tidak berjanji akan selalu kuat, tapi selama aku mampu, aku akan ada di sini. Dan jika suatu hari aku melemah, ketahuilah itu bukan karena hilangnya sayangku, melainkan karena aku manusia yang juga punya batas. Namun perasaan baikku padamu akan selalu tinggal.
+
+                Jika takdir tidak menyatukan kita, aku tetap berterima kasih. Karena melalui takdir, aku pernah ditemukan oleh insan yang membuatku merasa dicintai seadanya.
+
+                Kadoku sederhana, hanya makanan kecil dan doa-doa yang aku selipkan di sepertiga malam. Tapi semoga setiap hal kecil yang kuberi bisa membuatmu ingat bahwa ada seseorang yang pernah mendoakanmu dengan sungguh-sungguh.
+            </div>
+            <div class="footer">
+                selamat bertambah usia sayang. love u.
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openLetter() {
+            document.getElementById('btn-start').style.display = 'none';
+            document.getElementById('letter-container').style.display = 'block';
+            
+            // Tambahkan partikel kecil biar manis
+            for (let i = 0; i < 15; i++) {
+                const decor = document.createElement('div');
+                decor.className = 'decor';
+                decor.innerText = '💙';
+                decor.style.left = Math.random() * 100 + 'vw';
+                decor.style.top = Math.random() * 100 + 'vh';
+                decor.style.opacity = Math.random();
+                document.body.appendChild(decor);
+            }
+        }
+    </script>
+</body>
+  </html>
+  
